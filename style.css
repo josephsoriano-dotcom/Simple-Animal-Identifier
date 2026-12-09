@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    width: 80%;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #26374a;
+}
+
+p {
+    color: #555;
+}
+
+.microphone {
+    background-color: #e3efff;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #2a66e9;
+    font-weight: bold;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f50909;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+.result {
+    background-color: #f0f4f8;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+#prediction {
+    color: #000000;
+    font-size: 32px;
+}

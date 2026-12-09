@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Sound Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1> Simple Animal Sound Detector</h1>
+        <p>Imitate an animal sound and let AI identify what animal it is. Only 5 animals are supported (sheep, dog, duck, cow, chicken).</p>
+
+        <div class="microphone">
+            <span>MICROPHONE</span>
+        </div>
+
+        <button id="startBtn">Start </button>
+        <button id="stopBtn" disabled>Stop </button>
+
+        <p id="status">Status: Ready</p>
+
+        <div class="result">
+            <h2>Detected Animal</h2>
+            <h1 id="prediction">---</h1>
+            <p id="confidence">Confidence: --</p>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/speech-commands@0.4.0/dist/speech-commands.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
